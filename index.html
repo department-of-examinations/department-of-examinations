@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Department of Examinations - Sri Lanka</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #e6e6e6;
+}
+
+/* Header image */
+.header-image {
+  width: 100%;
+  background-color: #ffffff;
+  text-align: center;
+}
+
+.header-image img {
+  width: 100%;
+  max-width: 1200px;
+  height: auto;
+}
+
+/* Main container */
+.container {
+  width: 95%;
+  max-width: 420px;
+  margin: 20px auto;
+  background-color: #ffffff;
+  border: 1px solid #999999;
+  border-radius: 4px;
+}
+
+/* Inner padding */
+.inner {
+  padding: 14px;
+}
+
+/* Table form */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+
+td {
+  padding: 8px 4px;
+  vertical-align: middle;
+}
+
+/* Inputs */
+select,
+input {
+  width: 100%;
+  padding: 8px;
+  font-size: 14px;
+  border: 1px solid #888888;
+  border-radius: 3px;
+}
+
+/* Button */
+.button-row {
+  text-align: center;
+  margin-top: 14px;
+}
+
+button {
+  width: 100%;
+  padding: 10px;
+  background-color: #003366;
+  color: white;
+  border: none;
+  font-size: 15px;
+  cursor: pointer;
+  border-radius: 3px;
+}
+
+button:hover {
+  background-color: #002244;
+}
+
+/* Footer */
+.footer {
+  text-align: center;
+  font-size: 11px;
+  color: #333333;
+  margin: 20px 0;
+}
+
+/* Larger screens */
+@media (min-width: 768px) {
+  .container {
+    max-width: 500px;
+  }
+}
+</style>
+
+</head>
+<body>
+
+<!-- TOP IMAGE -->
+<div class="header-image">
+  <img src="header.png" alt="Department of Examinations Header">
+</div>
+
+<!-- FORM -->
+<div class="container">
+  <div class="inner">
+
+    <table>
+      <tr>
+        <td>Examination</td>
+        <td>
+          <select>
+            <option>G.C.E. (O/L) Examination</option>
+          </select>
+        </td>
+      </tr>
+
+      <tr>
+        <td>Year</td>
+        <td>
+          <select>
+            <option>2025 (2026)</option>
+          </select>
+        </td>
+      </tr>
+
+      <tr>
+        <td>Index Number</td>
+        <td>
+          <input type="text" id="index">
+        </td>
+      </tr>
+    </table>
+
+    <div class="button-row">
+      <button onclick="checkResult()">Submit</button>
+    </div>
+
+  </div>
+</div>
+
+<div class="footer">
+  © Department of Examinations, Sri Lanka
+</div>
+
+<script>
+function checkResult() {
+  var index = document.getElementById("index").value;
+  if (index === "54007798") {
+    window.location.href = "result.html";
+  } else {
+    alert("Result not found. Please check the Index Number.");
+  }
+}
+</script>
+
+</body>
+</html>
+
